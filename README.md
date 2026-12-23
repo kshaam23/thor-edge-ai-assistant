@@ -72,9 +72,7 @@ Configure model URLs, ports and the workspace path in `config/thor.env`. Set the
 - The terminal tool only runs allowlisted executables. Docker is deliberately excluded because it can be escalated to host access.
 - The allowlist is not a full sandbox (for example, `python` and `git` can execute code), so do not expose this service on a network.
 
-## Results from the wider internship work
 
-Benchmarks and write-ups from this work (Pi0.5 latency 627 to 320 ms, vLLM serving 25.3 to 87.2 tok/s, YOLO26-Pose on SiMa.ai Modalix) are in the portfolio deck: [add your Google Drive link here].
 
 ## Author
 
